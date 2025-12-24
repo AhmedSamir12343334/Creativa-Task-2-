@@ -1,0 +1,270 @@
+@import url('https://fonts.googleapis.com/css2?family=Barlow:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&family=Playfair+Display:ital,wght@0,400..900;1,400..900&family=Roboto:ital,wght@0,100..900;1,100..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Roboto", sans-serif;
+}
+
+aside {
+    width: 120px;
+    height: 100vh;
+    background-color: #FFC297;
+}
+
+.profile-image {
+    display: inline-block;
+    width: 65px;
+    height: 65px;
+    border-radius: 50%;
+    margin: 25px;
+}
+
+.i-1 {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 40px;
+    margin-top: 10px;
+}
+
+.i-1 i {
+    font-size: 24px;
+    cursor: pointer;
+    color: #FF7008;
+}
+
+.i-1 i:hover {
+    color: black;
+}
+
+#setting {
+    background-color: #FF7008;
+    color: white;
+    position: absolute;
+    bottom: 20px;
+    width: 60px;
+    height: 10%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 50%;
+}
+
+#setting:hover {
+    background-color: black;
+}
+
+
+.nav-links {
+    position: absolute;
+    display: flex;
+    flex-direction: column;
+    width: 200px;
+    height: 100vh;
+    top: 0;
+    left: 9%;
+    gap: 30px;
+    border: 1px solid #858585;
+    padding: 20px;
+}
+
+.nav-links #i-2 {
+    margin-left: -10px;
+    margin-top: -101%;
+    color: black;
+}
+
+
+h1 {
+    position: absolute;
+    top: 3%;
+    left: 20%;
+    font-size: 32px;
+    font-weight: 700;
+    line-height: 100%;
+    width: 117px;
+    height: 38px;
+}
+
+.nav-links i {
+    position: relative;
+    top: 29%;
+    left: 0%;
+    font-size: 20px;
+    color: #858585;
+}
+
+.nav-links a {
+    position: relative;
+    top: 20%;
+    left: 30%;
+    font-size: 18px;
+    text-decoration: none;
+    color: #858585;
+    font-weight: 500;
+}
+
+.nav-links .nav-link-1 {
+    color: black;
+}
+
+#i-4 {
+    color: black;
+}
+
+.nav-links a:hover {
+    color: black;
+}
+
+.form h1 {
+    position: absolute;
+    top: 10%;
+    left: 30%;
+    font-size: 45px;
+    font-weight: 600;
+    line-height: 100%;
+    width: 232px;
+    height: 53px;
+}
+
+.logo-image {
+    position: absolute;
+    top: 5%;
+    left: 80%;
+    width: 80x;
+    height: 80px;
+}
+
+#i-1 {
+    position: absolute;
+    top: 2%;
+    left: 90%;
+    font-size: 30px;
+    color: #858585;
+    cursor: pointer;
+}
+
+.logo-image-1 {
+    position: absolute;
+    top: 10px;
+    left: 95%;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    cursor: pointer;
+}
+
+#i-1:hover {
+    color: black;
+}
+
+.logo-image-1:hover {
+    border: 2px solid black;
+}
+
+.form-w{    
+    position: absolute;
+    top: 20%;
+    left: 30%;
+    width: 800px;
+    height: 400px;
+    border-radius: 10px;
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+
+}
+
+
+.form-w label {
+    font-size: 18px;
+    font-weight: 500;
+}
+.form-w input {
+    width: 100%;
+    height: 40px;
+    border: 1px solid #858585;
+    border-radius: 5px;
+    padding: 10px;
+    font-size: 16px;
+}
+
+.form-w select {
+    width: 370px;
+    height: 40px;
+    border: 1px solid #858585;
+    border-radius: 5px;
+    padding: 10px;
+    font-size: 16px;
+    background-color: white;
+}
+.form-w .r-4{
+    position: relative;
+    top: -127px;
+    left: 50%;
+    width: 370px;
+    height: 40px;
+}
+.form-w .r-5{
+    position: relative;
+    top: -65px;
+    left: 0%;
+    width: 350px;
+    height: 40px;
+}
+.form-w .w-1{
+    position: relative;
+    top: -20px;
+    width: 350px;
+    height: 40px;
+}
+.form-w .w-2{
+    position: relative;
+    top: -80px;
+    left: 50%;
+    width: 370px;
+    height: 40px;
+}
+
+.form-r{
+    position: relative;
+    top: -70px;
+}
+
+.p-1{
+    position: relative;
+    top: -120px;
+}
+
+.btn-1{
+    position: relative;
+    top: -90px;
+    left: 0%;
+    width: 150px;
+    height: 40px;
+    border: 2px solid #FF7008;
+    color: #FF7008;
+    border-radius: 5px;
+    font-size: 18px;
+    font-weight: 500;
+    cursor: pointer;
+}
+.btn-2{
+    position: relative;
+    top: -90px;
+    left: 20px;
+    width: 150px;
+    height: 40px;
+    background-color: #FF7008;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    font-size: 18px;
+    font-weight: 500;
+    cursor: pointer;
+}
